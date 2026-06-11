@@ -1,0 +1,32 @@
+{
+  "ref": "refs/heads/main",
+  "repository": {
+    "name": "financial-engineering-models",
+    "full_name": "your-org/financial-engineering-models",
+    "visibility": "private"
+  },
+  "pusher": {
+    "name": "your-username",
+    "email": "your-email@unifyapps.com"
+  },
+  "commits": [
+    {
+      "id": "b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8f9b1",
+      "message": "Resolve Graphviz FileNotFoundError and add 3-step binomial tree calculation",
+      "timestamp": "2026-06-11T13:45:12Z",
+      "url": "https://github.com/your-org/financial-engineering-models/commit/b1c2d3e4",
+      "author": {
+        "name": "your-username",
+        "email": "your-email@unifyapps.com"
+      },
+      "added": [
+        "models/options_greeks.py"
+      ],
+      "modified": [
+        "analysis/tcs_regression_march2026.py",
+        "requirements.txt"
+      ],
+      "removed": []
+    }
+  ]
+}
